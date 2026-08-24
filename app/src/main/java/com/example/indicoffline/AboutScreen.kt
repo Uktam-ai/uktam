@@ -84,7 +84,7 @@ fun AboutScreen(
             ) {
                 Image(
                     painter = painterResource(id = R.drawable.ic_uktam_logo),
-                    contentDescription = "Uktam Logo",
+                    contentDescription = null,
                     modifier = Modifier.fillMaxSize().scale(1.25f)
                 )
             }
@@ -192,7 +192,7 @@ fun AboutScreen(
                     )
                     Icon(
                         imageVector = Icons.AutoMirrored.Filled.ArrowForward,
-                        contentDescription = "View Source Code",
+                        contentDescription = null,
                         tint = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
@@ -218,7 +218,7 @@ fun AboutScreen(
                     )
                     Icon(
                         imageVector = Icons.AutoMirrored.Filled.ArrowForward,
-                        contentDescription = "View Source Code",
+                        contentDescription = null,
                         tint = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
@@ -244,7 +244,7 @@ fun AboutScreen(
                     )
                     Icon(
                         imageVector = Icons.AutoMirrored.Filled.ArrowForward,
-                        contentDescription = "View Source Code",
+                        contentDescription = null,
                         tint = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }

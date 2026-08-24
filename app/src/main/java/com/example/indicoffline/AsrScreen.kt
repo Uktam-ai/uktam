@@ -142,7 +142,7 @@ fun AsrScreen(
                         ) {
                             Image(
                                 painter = painterResource(id = R.drawable.ic_uktam_logo),
-                                contentDescription = "App Logo",
+                                contentDescription = null,
                                 modifier = Modifier.fillMaxSize()
                             )
                         }
